@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compare | Lumina</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* Specific comparison styles */
+        .comparison-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        .comparison-table th,
+        .comparison-table td {
+            text-align: left;
+            padding: 20px;
+            border-bottom: 1px solid var(--glass-border);
+            vertical-align: top;
+        }
+
+        .comparison-table th {
+            width: 200px;
+            color: var(--text-muted);
+            font-weight: 400;
+        }
+
+        .comparison-header img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-bottom: 10px;
+        }
+
+        .empty-state {
+            text-align: center;
+            padding: 60px;
+            color: var(--text-muted);
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">LUMINA</div>
+                <div class="nav-links">
+                    <a href="index.html">Home</a>
+                    <a href="#">Categories</a>
+                    <a href="compare.html" class="active">Compare <span id="compare-count"
+                            class="compare-badge">0</span></a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container" style="padding-top: 40px;">
+        <h1 class="section-title">Compare Products</h1>
+        <div id="compare-container">
+            <!-- Comparison Grid injected here -->
+        </div>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
